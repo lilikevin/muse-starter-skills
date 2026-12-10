@@ -4,6 +4,10 @@ A shareable starter guide for new Muse users. The site introduces reusable skill
 
 **Live site:** [https://lilikevin.github.io/muse-starter-skills/](https://lilikevin.github.io/muse-starter-skills/) · **Repository:** [github.com/lilikevin/muse-starter-skills](https://github.com/lilikevin/muse-starter-skills)
 
+## Featured project: Ledgerly
+
+[Ledgerly — Personal Finance Manager](https://github.com/lilikevin/finance-manager) is a privacy-first finance workspace that starts with empty data. It runs in a browser, keeps records in that browser, and can copy a workspace snapshot to a Google Sheet owned by the user. Its interface supports English and Traditional Chinese. Browser storage is not encrypted; use a browser profile under your control.
+
 ## What the guide covers
 
 - A plain-language explanation of what a Muse skill does, and the difference between **Ready** and **Adapted** skills.
@@ -15,6 +19,32 @@ A shareable starter guide for new Muse users. The site introduces reusable skill
 - A new-user invitation: code `DMGYCU`, one billion Muse tokens for each side, redeemed in Settings within 48 hours of joining.
 
 The guide's content is based on the [Muse starter skills guide PDF](https://muse.ai/files/1480741998447147/1529537885766266/kg9fsxll5jwvzliwhpmu8ufc/muse-starter-skills-guide.pdf), with the updates described above. Public pages should contain no personal data, account numbers, or private details.
+
+## Read and import skills from GitHub
+
+Each skill link opens GitHub repository search results for that name. This repository is a guide and does not bundle upstream skill files. Open a matching source repository and read its `SKILL.md` (or equivalent) before adding the skill to Muse.
+
+1. Open a skill link and check the repository and its license.
+2. Read the full instructions. Identify the method, required tools, and helper scripts.
+3. Inspect scripts for network access, credentials, shell commands, and installations. Do not run code you have not reviewed.
+4. Adapt or defer steps that do not fit Muse. Prefer Muse's built-in tools over unreviewed scripts.
+5. Import or save the reviewed skill through Muse's custom-skill flow, then test it on a low-risk task.
+
+These are GitHub search shortcuts, not endorsements of a particular repository. Confirm that a result contains the skill you intend to use.
+
+**Skill links**<br>
+[memory-curator](https://github.com/search?q=memory-curator&type=repositories)  [daily-briefing](https://github.com/search?q=daily-briefing&type=repositories)  [task-manager](https://github.com/search?q=task-manager&type=repositories)  [calendar-pro](https://github.com/search?q=calendar-pro&type=repositories)<br>
+[inbox-zero-coach](https://github.com/search?q=inbox-zero-coach&type=repositories)  [good-writing](https://github.com/search?q=good-writing&type=repositories)  [writing-assistant](https://github.com/search?q=writing-assistant&type=repositories)  [humanizer](https://github.com/search?q=humanizer&type=repositories)<br>
+[deep-research](https://github.com/search?q=deep-research&type=repositories)  [search-strategy](https://github.com/search?q=search-strategy&type=repositories)  [markitdown](https://github.com/search?q=markitdown&type=repositories)  [note-taker](https://github.com/search?q=note-taker&type=repositories)<br>
+[weekly-review](https://github.com/search?q=weekly-review&type=repositories)  [deep-work-planner](https://github.com/search?q=deep-work-planner&type=repositories)  [meeting-prep-brief](https://github.com/search?q=meeting-prep-brief&type=repositories)  [brainstorming](https://github.com/search?q=brainstorming&type=repositories)<br>
+[mind-mapper](https://github.com/search?q=mind-mapper&type=repositories)  [devils-advocate](https://github.com/search?q=devils-advocate&type=repositories)  [personal-research-assistant](https://github.com/search?q=personal-research-assistant&type=repositories)  [docs-search](https://github.com/search?q=docs-search&type=repositories)<br>
+[learning-sprint-planner](https://github.com/search?q=learning-sprint-planner&type=repositories)  [academy-guide](https://github.com/search?q=academy-guide&type=repositories)  [citation-manager](https://github.com/search?q=citation-manager&type=repositories)  [pdf-to-markdown](https://github.com/search?q=pdf-to-markdown&type=repositories)<br>
+[docx-pro](https://github.com/search?q=docx-pro&type=repositories)  [excel-pro](https://github.com/search?q=excel-pro&type=repositories)  [csv-pro](https://github.com/search?q=csv-pro&type=repositories)  [document-translator](https://github.com/search?q=document-translator&type=repositories)<br>
+[presentation-designer](https://github.com/search?q=presentation-designer&type=repositories)  [pdf-pro](https://github.com/search?q=pdf-pro&type=repositories)  [pomodoro-coach](https://github.com/search?q=pomodoro-coach&type=repositories)  [reminder-system](https://github.com/search?q=reminder-system&type=repositories)<br>
+[second-brain](https://github.com/search?q=second-brain&type=repositories)  [zettelkasten](https://github.com/search?q=zettelkasten&type=repositories)  [calendar-guardian](https://github.com/search?q=calendar-guardian&type=repositories)  [meal-plan-generator](https://github.com/search?q=meal-plan-generator&type=repositories)<br>
+[travel-day-planner](https://github.com/search?q=travel-day-planner&type=repositories)  [meeting-notes-ai](https://github.com/search?q=meeting-notes-ai&type=repositories)  [google-workspace-pro](https://github.com/search?q=google-workspace-pro&type=repositories)  [career-coach](https://github.com/search?q=career-coach&type=repositories)<br>
+[cv-review-generation](https://github.com/search?q=cv-review-generation&type=repositories)  [networking-coach](https://github.com/search?q=networking-coach&type=repositories)  [email-triage](https://github.com/search?q=email-triage&type=repositories)  [systematic-debugging](https://github.com/search?q=systematic-debugging&type=repositories)<br>
+[test-driven-development](https://github.com/search?q=test-driven-development&type=repositories)  [verification-before-completion](https://github.com/search?q=verification-before-completion&type=repositories)  [writing-plans](https://github.com/search?q=writing-plans&type=repositories)  [requesting-code-review](https://github.com/search?q=requesting-code-review&type=repositories)<br>
 
 ## Languages
 
@@ -75,6 +105,10 @@ Before publishing, scan the changed content for personal data, account numbers, 
 
 **網站網址：**[https://lilikevin.github.io/muse-starter-skills/](https://lilikevin.github.io/muse-starter-skills/) · **Repository：**[github.com/lilikevin/muse-starter-skills](https://github.com/lilikevin/muse-starter-skills)
 
+## 精選專案：Ledgerly
+
+[Ledgerly 個人財務管理工具](https://github.com/lilikevin/finance-manager)是從空白資料開始、重視隱私的財務工作區。它在瀏覽器中執行，並將資料存放於該瀏覽器；使用者也可選擇將工作區副本同步至自己擁有的 Google 試算表。介面支援英文與繁體中文。瀏覽器儲存資料未經加密，請使用自己掌控的瀏覽器個人檔案。
+
 ## 指南內容
 
 - 用淺白文字說明 Muse skill 的作用，以及 **Ready** 和 **Adapted** 的差異。
@@ -86,6 +120,32 @@ Before publishing, scan the changed content for personal data, account numbers, 
 - 新使用者邀請資訊：邀請碼 `DMGYCU`；雙方各得 10 億 Muse tokens；加入後 48 小時內到 Settings 兌換。
 
 指南以 [Muse starter skills guide PDF](https://muse.ai/files/1480741998447147/1529537885766266/kg9fsxll5jwvzliwhpmu8ufc/muse-starter-skills-guide.pdf) 為內容來源，並套用上述更新。公開頁面不得包含個人資料、帳號編號或私人細節。
+
+## 從 GitHub 閱讀並匯入技能
+
+每個技能連結都會開啟 GitHub 上以該名稱搜尋 repository 的結果。本 repository 提供入門指南，未附上其他作者的原始技能檔案。請開啟相符的來源 repository，先閱讀 `SKILL.md` 或同等文件，再將技能加入 Muse。
+
+1. 點選技能連結，檢查來源 repository 及其授權條款。
+2. 閱讀完整技能說明，確認其方法、所需工具及輔助程式。
+3. 檢查程式是否連網、處理憑證、執行 shell 指令或安裝套件。未檢查的程式不要執行。
+4. 將不適用於 Muse 的步驟改寫或暫緩，優先使用 Muse 內建工具。
+5. 透過 Muse 的自訂技能流程匯入或儲存已檢查的技能，再用低風險任務測試。
+
+這些是 GitHub 搜尋捷徑，並非對特定 repository 的背書。匯入前請確認搜尋結果包含你要使用的技能。
+
+**技能連結**<br>
+[memory-curator](https://github.com/search?q=memory-curator&type=repositories)  [daily-briefing](https://github.com/search?q=daily-briefing&type=repositories)  [task-manager](https://github.com/search?q=task-manager&type=repositories)  [calendar-pro](https://github.com/search?q=calendar-pro&type=repositories)<br>
+[inbox-zero-coach](https://github.com/search?q=inbox-zero-coach&type=repositories)  [good-writing](https://github.com/search?q=good-writing&type=repositories)  [writing-assistant](https://github.com/search?q=writing-assistant&type=repositories)  [humanizer](https://github.com/search?q=humanizer&type=repositories)<br>
+[deep-research](https://github.com/search?q=deep-research&type=repositories)  [search-strategy](https://github.com/search?q=search-strategy&type=repositories)  [markitdown](https://github.com/search?q=markitdown&type=repositories)  [note-taker](https://github.com/search?q=note-taker&type=repositories)<br>
+[weekly-review](https://github.com/search?q=weekly-review&type=repositories)  [deep-work-planner](https://github.com/search?q=deep-work-planner&type=repositories)  [meeting-prep-brief](https://github.com/search?q=meeting-prep-brief&type=repositories)  [brainstorming](https://github.com/search?q=brainstorming&type=repositories)<br>
+[mind-mapper](https://github.com/search?q=mind-mapper&type=repositories)  [devils-advocate](https://github.com/search?q=devils-advocate&type=repositories)  [personal-research-assistant](https://github.com/search?q=personal-research-assistant&type=repositories)  [docs-search](https://github.com/search?q=docs-search&type=repositories)<br>
+[learning-sprint-planner](https://github.com/search?q=learning-sprint-planner&type=repositories)  [academy-guide](https://github.com/search?q=academy-guide&type=repositories)  [citation-manager](https://github.com/search?q=citation-manager&type=repositories)  [pdf-to-markdown](https://github.com/search?q=pdf-to-markdown&type=repositories)<br>
+[docx-pro](https://github.com/search?q=docx-pro&type=repositories)  [excel-pro](https://github.com/search?q=excel-pro&type=repositories)  [csv-pro](https://github.com/search?q=csv-pro&type=repositories)  [document-translator](https://github.com/search?q=document-translator&type=repositories)<br>
+[presentation-designer](https://github.com/search?q=presentation-designer&type=repositories)  [pdf-pro](https://github.com/search?q=pdf-pro&type=repositories)  [pomodoro-coach](https://github.com/search?q=pomodoro-coach&type=repositories)  [reminder-system](https://github.com/search?q=reminder-system&type=repositories)<br>
+[second-brain](https://github.com/search?q=second-brain&type=repositories)  [zettelkasten](https://github.com/search?q=zettelkasten&type=repositories)  [calendar-guardian](https://github.com/search?q=calendar-guardian&type=repositories)  [meal-plan-generator](https://github.com/search?q=meal-plan-generator&type=repositories)<br>
+[travel-day-planner](https://github.com/search?q=travel-day-planner&type=repositories)  [meeting-notes-ai](https://github.com/search?q=meeting-notes-ai&type=repositories)  [google-workspace-pro](https://github.com/search?q=google-workspace-pro&type=repositories)  [career-coach](https://github.com/search?q=career-coach&type=repositories)<br>
+[cv-review-generation](https://github.com/search?q=cv-review-generation&type=repositories)  [networking-coach](https://github.com/search?q=networking-coach&type=repositories)  [email-triage](https://github.com/search?q=email-triage&type=repositories)  [systematic-debugging](https://github.com/search?q=systematic-debugging&type=repositories)<br>
+[test-driven-development](https://github.com/search?q=test-driven-development&type=repositories)  [verification-before-completion](https://github.com/search?q=verification-before-completion&type=repositories)  [writing-plans](https://github.com/search?q=writing-plans&type=repositories)  [requesting-code-review](https://github.com/search?q=requesting-code-review&type=repositories)<br>
 
 ## 語言版本
 
