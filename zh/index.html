@@ -35,6 +35,25 @@
 .feature-card:first-child{background:#fbfff1;border-color:#c8d5ac}.feature-card h3{font-size:20px;line-height:1.3}
 .feature-source{display:inline-block;margin-top:12px;color:var(--green);font-size:13px;font-weight:700;text-underline-offset:3px}
 .day-one-tip{margin:0 0 22px;padding:19px 22px;border:1px solid #315f49;border-radius:16px;background:#1c2b23;color:#edf0e8}.day-one-tip .tag{background:var(--lime);color:#19251f}.day-one-tip h3{font-size:20px;line-height:1.3;margin:9px 0 5px;color:#f5f3ee}.day-one-tip p{font-size:15px;color:#c2cec3;margin:0}
+
+.case-card{background:var(--card,#fffefa);border:1px solid var(--line,#d9ddd4);border-radius:22px;padding:clamp(20px,4vw,32px)}
+.case-card h3{font-size:clamp(18px,2.4vw,22px);line-height:1.3;margin:24px 0 12px}
+.case-card .case-intro{font-size:17px;line-height:1.75;margin:0 0 22px}
+.case-steps{padding-left:1.45em;display:grid;gap:10px;line-height:1.65;margin:0}
+.case-example{margin-top:26px;padding:clamp(18px,3vw,24px);border-radius:16px;background:#f1f3ed}
+.case-example h3{margin-top:0}
+.case-dialogue{display:grid;gap:10px;list-style:none;padding:0;margin:0;line-height:1.65}
+.case-dialogue li{padding:12px 14px;background:rgba(255,255,255,.72);border-radius:12px}
+.case-prompt-wrap{margin-top:26px}
+.case-prompt-wrap h3{margin-top:0}
+.case-toolbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0}
+.case-copy{border:0;border-radius:99px;background:var(--green,#315f49);color:#fff;font:inherit;font-weight:700;padding:10px 17px;cursor:pointer}
+.case-copy:hover{filter:brightness(.92)}
+.case-copy-status{font-size:13px;color:var(--muted,#64716a)}
+.case-prompt-output{margin:0;padding:18px;border:1px solid #34473d;border-radius:14px;background:#1c2b23;color:#edf0e8;white-space:pre-wrap;overflow-wrap:anywhere;max-height:55vh;overflow:auto;font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+.case-note{font-size:14px;line-height:1.65;color:var(--muted,#64716a);margin:22px 0 0}
+@media(max-width:600px){.case-card .case-intro{font-size:16px}.case-prompt-output{padding:14px;font-size:12px}}
+
 </style>
 </head>
 <body>
@@ -70,6 +89,37 @@
 <article class="day"><div class="day-label">Day 6</div><h3>deep-research + markitdown</h3><p>挑一項尚未決定的事項進行完整研究，再把一份雜亂檔案轉成清楚筆記。</p></article>
 <article class="day"><div class="day-label">Day 7</div><h3>weekly-review</h3><p>為本週收尾：清理收件匣、回顧行事曆，再選出下週最重要的 3 件事。</p></article>
 </div><div class="rules"><div class="rule"><strong>只用於真實工作</strong>拿你確實需要交付的工作來練習。虛構範例幫助有限。</div><div class="rule"><strong>直接指出修正</strong>Muse 會記住你的修正，第二週就能做得更好。</div><div class="rule"><strong>一次一項</strong>一天真正學會一項技能，勝過一個下午匆匆看過五項。</div></div></div></section>
+<section class="section" id="use-cases"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">應用實例</div><h2>應用實例：由已知資料開始，用問答模式做一次完整性格測試</h2></div></div>
+<article class="case-card">
+<p class="case-intro">唔使由零開始。你對自己已經有好多已知資料：背景、習慣、做過嘅決定、身邊人講過你嘅嘢。呢個方法就係由呢啲已知資料出發，等 AI 用問答方式逐項問落去，問到夠完整為止，做出一份有例子支持嘅性格分析。</p>
+<h3>點做：</h3>
+<ol class="case-steps">
+<li>先將已知資料交畀 AI：背景、日常習慣、幾個具體例子</li>
+<li>AI 每次只問一條問題，唔好一次過問晒；你用真實例子答，唔好只答「係」或者「唔係」</li>
+<li>每答完一組，AI 將嗰句講法記入核對表：符合／部分符合／未核實，寫低你嘅例子</li>
+<li>問到以下幾方面都有例子支持，先算完整：做決定嘅方式、對人嘅方式、情緒同壓力反應、日常習慣、對成就同關係嘅睇法</li>
+<li>最後整理：核心優勢、值得留意嘅盲點、未核實嘅部分（留低日後再補）</li>
+</ol>
+<div class="case-example">
+<h3>示範對話（虛構人物阿強，純粹示範做法）：</h3>
+<ul class="case-dialogue">
+<li>AI：「你最近一次做重要決定係點做嘅？有冇具體例子？」</li>
+<li>阿強：「上個月買車，我問咗三個朋友，睇咗十幾篇評價，最後憑感覺揀咗最鍾意嗰架。」</li>
+<li>AI 記錄：做決定靠收集意見加直覺，較少系統化比較 → 例子已記入核對表。</li>
+<li>AI：「咁你平時遇到唔同意見，會點處理？」</li>
+<li>阿強：「我多數即刻講出嚟，唔想拖；不過事後諗返，有時會覺得自己講得太直接。」</li>
+<li>AI 記錄：表達直接，事後會反思語氣 → 例子已記入核對表。</li>
+</ul>
+</div>
+<div class="case-prompt-wrap">
+<h3>即貼即用 prompt（附 copy 按鈕）：</h3>
+<div class="case-toolbar"><button class="case-copy" type="button" data-copy-target="personality-prompt-zh" data-copy-success="已複製" data-copy-failure="請選取提示詞並手動複製。">複製提示詞</button><span class="case-copy-status" aria-live="polite"></span></div>
+<pre class="case-prompt-output" id="personality-prompt-zh"><code>我想做一次完整性格測試，由已知資料開始，用問答模式進行。我嘅已知資料如下：[貼上背景、習慣、具體例子]。請你每次只問一條問題，根據我嘅回答再追問，唔好一次過問晒所有問題。每問完一組，將相關講法記入核對表：符合／部分符合／未核實，寫低我嘅例子。請覆蓋以下方面：做決定嘅方式、對人嘅方式、情緒同壓力反應、日常習慣、對成就同關係嘅睇法。全部方面都有例子支持之後，先整理出我嘅完整性格分析：核心優勢、值得留意嘅盲點、未核實嘅部分。注意：不要只講好話，證據不足要寫明未核實；這不是心理測驗或診斷。</code></pre>
+</div>
+<p class="case-note">注意：呢個方法唔係心理測驗，亦唔係診斷；核對狀態只代表目前例子嘅支持程度。</p>
+</article>
+</div></section>
 <section class="section" id="skills"><div class="wrap"><div class="section-head"><div><div class="eyebrow">依工作類型瀏覽</div><h2>技能詳情</h2></div><p>每項技能用一句話說明方法。點選技能名稱，可在 GitHub 搜尋名稱相符的技能 repository。你可以從範例指令開始。</p></div>
 <div class="group"><h3>清楚寫作與思考</h3><div class="skill-grid">
 <article class="skill"><div class="skill-top"><h4><a href="https://github.com/lilikevin/muse-starter-skills/blob/main/skills/good-writing/SKILL.md" target="_blank" rel="noopener noreferrer">good-writing</a></h4><span class="tag adapted">需要自行調整</span></div><p>無論有沒有 AI 助理，都能寫得實用、清楚且保有個人風格：鎖定一位讀者與一個主旨，提出具體可查證的主張。</p><div class="try"><b>試試：</b>「用我的語氣重寫這段文字：平實、具體，不要廢話。」</div></article>
@@ -124,5 +174,18 @@
 <section class="section" id="ledgerly"><div class="wrap"><div class="section-head"><div><div class="eyebrow">精選專案</div><h2>Ledgerly</h2></div><p>以空白資料開始、重視隱私的個人財務管理工作區。</p></div><article class="intro-card ledgerly-card"><h3>從空白工作區開始管理個人財務</h3><p>Ledgerly 在瀏覽器中執行，並將資料存放於該瀏覽器。使用者可選擇將工作區副本同步至自己擁有的 Google 試算表。介面支援英文及繁體中文。</p><p style="margin-top:12px">瀏覽器儲存資料未經加密，請妥善保管自己的瀏覽器個人檔案。</p><p>Ledgerly 也附有可重複使用的 assistant skill。匯入 Muse 前，請依<a href="#import">同一套五步驟審查方法</a>檢查。</p><div class="ledgerly-actions"><a class="button" href="https://github.com/lilikevin/finance-manager" target="_blank" rel="noopener noreferrer">前往 Ledgerly GitHub ↗</a><a class="button secondary" href="https://github.com/lilikevin/finance-manager/blob/main/SKILL.md" target="_blank" rel="noopener noreferrer">閱讀 Ledgerly skill ↗</a></div></article></div></section>
 <section class="wrap" id="invite" style="padding:32px 0 70px"><div class="invite"><div><div class="eyebrow">給 Muse 新手的歡迎</div><h2>先從少量開始。<br/>按需要增加。</h2><p>使用邀請碼加入 Muse <b>DMGYCU</b>。你和邀請你的人各可獲得 1 billion Muse tokens。加入後 48 小時內，請在設定中兌換邀請碼。</p><a class="button" href="https://muse.ai/" target="_blank" rel="noopener noreferrer">前往 muse.ai 加入 ↗</a></div><div><div aria-label="Invite code DMGYCU" class="code">DMGYCU</div><small>在設定中兌換 · 48 小時內</small></div></div></section>
 </main><footer class="wrap footer"><span>Muse starter skills · A practical guide for new users</span><span>先從少量開始；每週實際使用一項技能，勝過只聽過五十項。</span></footer>
+
+<script>
+document.querySelectorAll('.case-copy').forEach(button=>button.addEventListener('click',async()=>{
+ const target=document.getElementById(button.dataset.copyTarget);
+ const status=button.parentElement.querySelector('.case-copy-status');
+ const text=target.textContent.trim();
+ try{
+  if(navigator.clipboard&&window.isSecureContext) await navigator.clipboard.writeText(text);
+  else{const field=document.createElement('textarea');field.value=text;field.style.position='fixed';field.style.opacity='0';document.body.appendChild(field);field.select();const copied=document.execCommand('copy');field.remove();if(!copied) throw new Error('copy failed');}
+  status.textContent=button.dataset.copySuccess;
+ }catch(error){status.textContent=button.dataset.copyFailure;}
+}));
+</script>
 </body>
 </html>
