@@ -5,6 +5,8 @@ category: productivity
 source: https://x.com/addyosmani/status/2130198795678015606 (Addy Osmani, "Good writing, with or without an agent", 8 December 2026, 11 min read)
 ---
 
+> **Disclaimer:** Modified from Addy Osmani's ["Good writing, with or without an agent"](https://x.com/addyosmani/status/2130198795678015606).
+
 # Good Writing
 
 ## Overview

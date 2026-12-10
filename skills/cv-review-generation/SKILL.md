@@ -10,6 +10,8 @@ category: career
 source: https://github.com/ai-job-search-dev/ai-job-search (README "How /apply works" and "Customization"; .claude/commands/apply.md; .claude/skills/job-application-assistant/01-candidate-profile.md, 03-writing-style.md, 04-job-evaluation.md, 05-cv-templates.md, 10-echo-traps.md; CLAUDE.md verification checklist; commit 143aa6c00e5bf0faa8838619449953fb4e468af6, MIT)
 ---
 
+> **Disclaimer:** Modified from [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) (MIT). Adapted from the original job-application skill and narrowed to CV review and generation only.
+
 # CV Review & Generation
 
 Review and generate CVs the way the ai-job-search `/apply` workflow does its CV half:

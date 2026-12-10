@@ -6,6 +6,8 @@ allowed-tools: [Read, Write, Edit, Bash]
 source: https://github.com/aicodedecode/awesome-muse-skills (skills-imported/markitdown, imported; original collection: microsoft/markitdown, https://github.com/microsoft/markitdown; license: MIT)
 ---
 
+> **Disclaimer:** Modified from the markitdown skill in [awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills), originally from [Microsoft MarkItDown](https://github.com/microsoft/markitdown) (MIT).
+
 # MarkItDown - File to Markdown Conversion
 
 ## Overview

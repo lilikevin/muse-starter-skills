@@ -13,6 +13,8 @@ category: general
 source: https://github.com/aicodedecode/awesome-muse-skills (skills-imported/deep-research, imported; original collection: affaan-m/ECC, https://github.com/affaan-m/ECC; license: MIT)
 ---
 
+> **Disclaimer:** Modified from the deep-research skill in [awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills), originally from [affaan-m/ECC](https://github.com/affaan-m/ECC) (MIT).
+
 # Deep Research — Disciplined Meta-Research
 
 Turn "research this topic" into an auditable, reusable investigation instead of a one-shot wall of text. The output is a folder you can return to in a month: every claim traces to a specific source file, the plan documents *why* each choice was made, and a refresh protocol lets you update it later without re-running everything.

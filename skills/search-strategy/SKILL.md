@@ -6,6 +6,8 @@ user-invocable: false
 source: https://github.com/aicodedecode/awesome-muse-skills (skills-imported/search-strategy, imported; original collection: anthropics/knowledge-work-plugins, https://github.com/anthropics/knowledge-work-plugins; license: Apache-2.0)
 ---
 
+> **Disclaimer:** Modified from the search-strategy skill in [awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills), originally from [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) (Apache-2.0).
+
 <!-- Provenance: adapted from anthropics/knowledge-work-plugins (Apache-2.0, (c) Anthropic).
 Original skill: https://github.com/anthropics/knowledge-work-plugins/tree/main/enterprise-search/skills/search-strategy. Changes for Muse AI: Claude/Cowork product refs -> Muse AI; MCP -> connector; CLAUDE.md -> MUSE.md; ${CLAUDE_PLUGIN_ROOT} -> this skill's directory; /plugin:command refs -> skill refs. -->
 
