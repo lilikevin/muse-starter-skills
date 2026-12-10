@@ -6,7 +6,7 @@ A shareable starter guide for new Muse users. The site introduces reusable skill
 
 ## Featured project: Ledgerly
 
-[Ledgerly — Personal Finance Manager](https://github.com/lilikevin/finance-manager) is a privacy-first finance workspace that starts with empty data. It runs in a browser, keeps records in that browser, and can copy a workspace snapshot to a Google Sheet owned by the user. Its interface supports English and Traditional Chinese. Browser storage is not encrypted; use a browser profile under your control.
+[Ledgerly — Personal Finance Manager](https://github.com/lilikevin/finance-manager) is a privacy-first finance workspace that starts with empty data. It runs in a browser, keeps records in that browser, and can copy a workspace snapshot to a Google Sheet owned by the user. Its interface supports English and Traditional Chinese. Browser storage is not encrypted; use a browser profile under your control. The repository also includes a reusable assistant skill: [read `SKILL.md`](https://github.com/lilikevin/finance-manager/blob/main/SKILL.md). To use it in Muse, read the file in full and follow the same five-step review process above before importing it through Muse's custom-skill flow.
 
 ## What the guide covers
 
@@ -107,7 +107,7 @@ Before publishing, scan the changed content for personal data, account numbers, 
 
 ## 精選專案：Ledgerly
 
-[Ledgerly 個人財務管理工具](https://github.com/lilikevin/finance-manager)是從空白資料開始、重視隱私的財務工作區。它在瀏覽器中執行，並將資料存放於該瀏覽器；使用者也可選擇將工作區副本同步至自己擁有的 Google 試算表。介面支援英文與繁體中文。瀏覽器儲存資料未經加密，請使用自己掌控的瀏覽器個人檔案。
+[Ledgerly 個人財務管理工具](https://github.com/lilikevin/finance-manager)是從空白資料開始、重視隱私的財務工作區。它在瀏覽器中執行，並將資料存放於該瀏覽器；使用者也可選擇將工作區副本同步至自己擁有的 Google 試算表。介面支援英文與繁體中文。瀏覽器儲存資料未經加密，請使用自己掌控的瀏覽器個人檔案。 Repository 也附有可重複使用的 assistant skill：[閱讀 `SKILL.md`](https://github.com/lilikevin/finance-manager/blob/main/SKILL.md)。若要匯入 Muse，請先讀完整份檔案，依本指南的五步驟方法審查，再透過 Muse 自訂技能流程匯入。
 
 ## 指南內容
 
