@@ -50,13 +50,10 @@ against the candidate's stated target role type and the CV is a general one.
 | `verify_pdf.py --ascii-dates` | Scan the extracted text by hand for a year joined to a non-ASCII dash; fix in the source with a single ASCII hyphen and re-verify. |
 | `verify_layout.py` (bbox measurement) | Visual heuristics on the rendered pages, using the same thresholds as judgement guides: a hole over ~100pt (about 7 blank lines), a non-final page ending more than 25% early, a final page more than 35% empty, body text colliding with the footer, an entry header orphaned from its bullets. |
 | Reviewer agent (Claude Agent tool, read-only) | A fresh-context reviewer subagent (`subagent.spawn`) given the draft inline plus the profile and the target; it returns edits as text and cannot edit. For a light review, a structured second pass in the same turn is acceptable — say which was used. |
-| Profile store (`01-candidate-profile.md` + `CLAUDE.md` + master CV) | Kevin's CV source files plus memory (`~/memory/scenes/用戶.md`, `~/MEMORY.md` 流水賬). Confirmed facts get written back in the same turn — see the standing rule below. |
+| Profile store (`01-candidate-profile.md` + `CLAUDE.md` + master CV) | the user's CV source files plus relevant memory, if available. Confirmed facts get written back in the same turn — see the standing rule below. |
 | `05-cv-templates.md` LaTeX structure | Section structure, order and budgets below (tool-independent). LaTeX syntax, escaping, spacing and font rules are dropped. |
 
-**Kevin defaults:** CV language is English, US English (UK English only for MBA
-study content — a CV is career content). Format is Word (.docx) as the editable
-source, PDF for verification and sharing. Hard limit is exactly 2 pages. No Claude
-subscription, API credits, LaTeX install or Bun is required or assumed.
+**General defaults:** Match the CV language and regional spelling to the target market and the user's preference. Use Word (.docx) as the editable source and PDF for verification and sharing. Keep the hard limit at exactly 2 pages. No paid AI subscription, API credits, LaTeX installation or Bun is required or assumed.
 
 **What was dropped, and why:**
 
@@ -121,7 +118,7 @@ before drafting, and do not treat the conversation alone as a source.
 **Standing rule — write new facts back in the same turn.** If the user confirms,
 corrects or supplies a fact that is not already in the CV source — a metric, a
 project detail, a skill, a scope correction — update the CV source (and record it
-in `~/MEMORY.md` 流水賬 per housekeeping) in the same turn. Do not leave it
+in the user's relevant memory, where available, per applicable housekeeping instructions) in the same turn. Do not leave it
 living only in the conversation. A fact that exists only in chat will be treated
 as unsupported by a later session and stripped from drafts as a fabrication.
 Anything absent from the sources does not exist as far as future drafting is
@@ -199,8 +196,7 @@ expected <Month Year>." / "Expected completion <Month Year>."). The profile
 statement, the education entry and any availability note must all give the same
 completion date. Claiming a credential not yet held is a factual misstatement,
 discovered at transcript or reference check. The same applies to in-progress
-certifications and courses. (Kevin's case: the Manchester Global MBA, Jan 2026–
-Dec 2027, is in progress and must be labelled as such, never as a bare range.)
+certifications and courses. For example, label a degree as "In progress, expected <Month Year>," never as a bare range.
 
 **Tenure versus visible output.** Look at each role the way a stranger will:
 date span versus how much work is shown. A two-year role represented by a single

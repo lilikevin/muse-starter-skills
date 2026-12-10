@@ -1,6 +1,6 @@
 ---
 name: good-writing
-description: Write well with or without an AI agent, in Addy Osmani's method: useful, clear, and yours. Use when drafting, editing, or reviewing any piece of writing for Kevin.
+description: Write well with or without an AI agent, in Addy Osmani's method: useful, clear, and yours. Use when drafting, editing, or reviewing any piece of writing for the user.
 category: productivity
 source: https://x.com/addyosmani/status/2130198795678015606 (Addy Osmani, "Good writing, with or without an agent", 8 December 2026, 11 min read)
 ---
@@ -11,13 +11,13 @@ source: https://x.com/addyosmani/status/2130198795678015606 (Addy Osmani, "Good 
 
 Good writing is something only the author can write: their perspective, experiences, and passion. AI agents can help, but the important parts are always the author's. A piece produced from a prompt alone is no different from anyone else's. Full generation that really feels human is still a way off: model output can imitate voice and phrasing, but it often lacks a real opinion, insight based on something that actually happened, and reasoning that is reasoned rather than assembled.
 
-Apply this skill whenever drafting or editing writing for Kevin, alongside the writing-assistant and humanizer skills. The test at the end is simple: useful, clear, and yours.
+Apply this skill whenever drafting or editing writing for the user, alongside the writing-assistant and humanizer skills. The test at the end is simple: useful, clear, and yours.
 
 ## When to use
 
 - Drafting or editing an article, post, email, report, or CV text
 - Reviewing a draft that sounds generic or AI-written
-- Helping Kevin find his angle, structure, or stance before writing
+- Helping the user find their angle, structure, or stance before writing
 - Rewriting a draft that is vague, padded, or hedging
 
 ## Core principles
