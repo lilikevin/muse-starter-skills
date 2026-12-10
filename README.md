@@ -10,7 +10,7 @@ A shareable starter guide for new Muse users. The site introduces reusable skill
 
 ## What the guide covers
 
-- A plain-language explanation of what a Muse skill does, and the difference between **Ready** and **Adapted** skills.
+- A plain-language explanation of what a Muse skill does: **Ready** skills can be used as-is, while **Needs self-adjustment** skills keep their original method and must be adjusted by the AI to its needs before use with Muse's built-in tools.
 - A 16-item starter list, with `memory-curator` first.
 - A seven-day plan that begins with `memory-curator` on Day 1.
 - Grouped skill descriptions and a short example prompt for each skill, including five additions: `calendar-guardian`, `email-triage`, `pdf-pro`, `meal-plan-generator`, and `travel-day-planner`.
@@ -99,7 +99,7 @@ Before publishing, scan the changed content for personal data, account numbers, 
 
 ## 指南內容
 
-- 用淺白文字說明 Muse skill 的作用，以及 **Ready** 和 **Adapted** 的差異。
+- 用淺白文字說明 Muse skill 的作用：**Ready（可直接使用）** 技能可照原樣使用；**需要自行調整** 技能保留原有方法，但 AI 使用 Muse 內建工具前，需按自身需求調整該方法。
 - 16 項 Starter 技能清單，`memory-curator` 排第一。
 - 七日入門計畫，Day 1 從 `memory-curator` 開始。
 - 按用途分組的技能介紹和短範例提示詞，並加入五項技能：`calendar-guardian`、`email-triage`、`pdf-pro`、`meal-plan-generator` 和 `travel-day-planner`。
