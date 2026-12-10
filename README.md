@@ -15,9 +15,9 @@ The MIT License applies to original code and text authored for this repository. 
 ## What the guide covers
 
 - A plain-language explanation of what a Muse skill does: **Ready** skills can be used as-is, while **Needs self-adjustment** skills keep their original method and must be adjusted by the AI to its needs before use with Muse's built-in tools.
-- A 16-item starter list, with `memory-curator` first.
+- A 17-item starter list, with `memory-curator` first.
 - A seven-day plan that begins with `memory-curator` on Day 1.
-- Grouped skill descriptions and a short example prompt for each skill, including five additions: `calendar-guardian`, `email-triage`, `pdf-pro`, `meal-plan-generator`, and `travel-day-planner`.
+- Grouped skill descriptions and a short example prompt for each skill, including `ui-ux-pro-max` and five additions: `calendar-guardian`, `email-triage`, `pdf-pro`, `meal-plan-generator`, and `travel-day-planner`.
 - The optional builder track for software and automation work.
 - A bilingual copy-ready setup prompt, including the memory-import workflow, plus separate copy pages for each language.
 - An adapted, copyable guide to the full-powered AGENTS.md rules.
@@ -51,6 +51,7 @@ Search links are temporary shortcuts, not endorsements of a particular repositor
 [travel-day-planner](https://github.com/aicodedecode/awesome-muse-skills/blob/main/skills/travel-day-planner/SKILL.md)  [meeting-notes-ai](https://github.com/aicodedecode/awesome-muse-skills/blob/main/skills/meeting-notes-ai/SKILL.md)  [google-workspace-pro](https://github.com/aicodedecode/awesome-muse-skills/blob/main/skills/google-workspace-pro/SKILL.md)  [career-coach](https://github.com/aicodedecode/awesome-muse-skills/blob/main/skills/career-coach/SKILL.md)<br>
 [cv-review-generation](https://github.com/search?q=cv-review-generation&type=repositories)  [networking-coach](https://github.com/aicodedecode/awesome-muse-skills/blob/main/skills/networking-coach/SKILL.md)  [email-triage](https://github.com/aicodedecode/awesome-muse-skills/blob/main/skills/email-triage/SKILL.md)  [systematic-debugging](https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md)<br>
 [test-driven-development](https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md)  [verification-before-completion](https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md)  [writing-plans](https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md)  [requesting-code-review](https://github.com/obra/superpowers/blob/main/skills/requesting-code-review/SKILL.md)<br>
+[ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md)<br>
 
 ## Languages
 
@@ -124,9 +125,9 @@ MIT 授權適用於本 repository 原創的程式碼與文字，不涵蓋 [THIRD
 ## 指南內容
 
 - 用淺白文字說明 Muse skill 的作用：**Ready（可直接使用）** 技能可照原樣使用；**需要自行調整** 技能保留原有方法，但 AI 使用 Muse 內建工具前，需按自身需求調整該方法。
-- 16 項 Starter 技能清單，`memory-curator` 排第一。
+- 17 項 Starter 技能清單，`memory-curator` 排第一。
 - 七日入門計畫，Day 1 從 `memory-curator` 開始。
-- 按用途分組的技能介紹和短範例提示詞，並加入五項技能：`calendar-guardian`、`email-triage`、`pdf-pro`、`meal-plan-generator` 和 `travel-day-planner`。
+- 按用途分組的技能介紹和短範例提示詞，包括 `ui-ux-pro-max` 及五項補充技能：`calendar-guardian`、`email-triage`、`pdf-pro`、`meal-plan-generator` 和 `travel-day-planner`。
 - 適合軟體及自動化建置工作的選讀 Builder track。
 - 中英雙語的 Muse 設定提示詞，包含記憶匯入流程，並提供兩個語言版本的複製頁面。
 - 可複製使用的 Full-powered AGENTS.md 改編指南。
@@ -160,6 +161,7 @@ MIT 授權適用於本 repository 原創的程式碼與文字，不涵蓋 [THIRD
 [travel-day-planner](https://github.com/aicodedecode/awesome-muse-skills/blob/main/skills/travel-day-planner/SKILL.md)  [meeting-notes-ai](https://github.com/aicodedecode/awesome-muse-skills/blob/main/skills/meeting-notes-ai/SKILL.md)  [google-workspace-pro](https://github.com/aicodedecode/awesome-muse-skills/blob/main/skills/google-workspace-pro/SKILL.md)  [career-coach](https://github.com/aicodedecode/awesome-muse-skills/blob/main/skills/career-coach/SKILL.md)<br>
 [cv-review-generation](https://github.com/search?q=cv-review-generation&type=repositories)  [networking-coach](https://github.com/aicodedecode/awesome-muse-skills/blob/main/skills/networking-coach/SKILL.md)  [email-triage](https://github.com/aicodedecode/awesome-muse-skills/blob/main/skills/email-triage/SKILL.md)  [systematic-debugging](https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md)<br>
 [test-driven-development](https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md)  [verification-before-completion](https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md)  [writing-plans](https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md)  [requesting-code-review](https://github.com/obra/superpowers/blob/main/skills/requesting-code-review/SKILL.md)<br>
+[ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md)<br>
 
 ## 語言版本
 
