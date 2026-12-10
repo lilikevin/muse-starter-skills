@@ -21,7 +21,7 @@ The guide's content is based on the [Muse starter skills guide PDF](https://muse
 - English: [`index.html`](index.html)
 - 繁體中文: [`zh/index.html`](zh/index.html)
 
-The language links in the page header connect the two versions. When changing a skill or plan, update both pages so that their content and order remain aligned. Keep skill identifiers, invite-code terms, and practical safety instructions consistent across languages.
+The language links in the page header connect the two versions. When changing a skill or plan, update both pages so that their content and order remain aligned. Keep skill identifiers, invite-code terms, and practical safety instructions consistent across languages. Skill names in the skill library link to GitHub repository search results for that name.
 
 ## Repository layout
 
@@ -92,7 +92,7 @@ Before publishing, scan the changed content for personal data, account numbers, 
 - 英文：[`index.html`](index.html)
 - 繁體中文：[`zh/index.html`](zh/index.html)
 
-頁面頂端的語言連結可切換版本。更新技能或計畫時，請同步修改兩個頁面，讓內容與排序保持一致。不同語言版本的技能識別名稱、邀請條件及安全指引也應相符。
+頁面頂端的語言連結可切換版本。更新技能或計畫時，請同步修改兩個頁面，讓內容與排序保持一致。不同語言版本的技能識別名稱、邀請條件及安全指引也應相符。 技能庫中的名稱也可點擊，前往 GitHub 搜尋相符的 repository。
 
 ## Repository 結構
 
