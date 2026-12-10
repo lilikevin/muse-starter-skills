@@ -4,8 +4,6 @@ A shareable starter guide for new Muse users. The site introduces reusable skill
 
 **Live site:** [https://lilikevin.github.io/muse-starter-skills/](https://lilikevin.github.io/muse-starter-skills/) · **Repository:** [github.com/lilikevin/muse-starter-skills](https://github.com/lilikevin/muse-starter-skills)
 
-> GitHub Pages must be enabled for the repository before the live-site address serves the site. Choose **Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save**. GitHub Pages will publish the English homepage and the Traditional Chinese page under `/zh/`.
-
 ## What the guide covers
 
 - A plain-language explanation of what a Muse skill does, and the difference between **Ready** and **Adapted** skills.
@@ -76,8 +74,6 @@ Before publishing, scan the changed content for personal data, account numbers, 
 這是一份供新 Muse 使用者分享的入門指南。網站介紹可重複使用的技能、實用的七日採用計畫、依任務分類的技能範例，以及安全檢查匯入技能的五步驟方法。網站提供英文和繁體中文版本。
 
 **網站網址：**[https://lilikevin.github.io/muse-starter-skills/](https://lilikevin.github.io/muse-starter-skills/) · **Repository：**[github.com/lilikevin/muse-starter-skills](https://github.com/lilikevin/muse-starter-skills)
-
-> 必須先為 repository 啟用 GitHub Pages，網站網址才會提供頁面。請到 **Settings → Pages → Deploy from a branch**，選擇 `main` 和 `/(root)`，再按 Save。GitHub Pages 會發布英文首頁及 `/zh/` 繁體中文版。
 
 ## 指南內容
 
