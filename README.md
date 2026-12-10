@@ -15,6 +15,8 @@ A shareable starter guide for new Muse users. The site introduces reusable skill
 - A seven-day plan that begins with `memory-curator` on Day 1.
 - Grouped skill descriptions and a short example prompt for each skill, including five additions: `calendar-guardian`, `email-triage`, `pdf-pro`, `meal-plan-generator`, and `travel-day-planner`.
 - The optional builder track for software and automation work.
+- A bilingual copy-ready setup prompt, including the memory-import workflow, plus separate copy pages for each language.
+- An adapted, copyable guide to the full-powered AGENTS.md rules.
 - A five-step review process for importing skills, plus a starter checklist.
 - A new-user invitation: code `DMGYCU`, one billion Muse tokens for each side, redeemed in Settings within 48 hours of joining.
 
@@ -57,10 +59,22 @@ The language links in the page header connect the two versions. When changing a 
 
 ```text
 .
-├── index.html       # English, responsive single-page site
-├── README.md        # Project guide in English and Traditional Chinese
+├── README.md                         # Bilingual project documentation
+├── index.html                        # English responsive homepage
+├── prompt.html                       # English setup-prompt copy page
+├── prompt.md                         # Standalone bilingual setup prompt
+├── guides/
+│   └── full-powered-agents.md        # Adapted, copyable AGENTS guide
+├── skills/
+│   ├── active-learning/SKILL.md
+│   ├── cv-review-generation/SKILL.md
+│   ├── deep-research/SKILL.md
+│   ├── good-writing/SKILL.md
+│   ├── markitdown/SKILL.md
+│   └── search-strategy/SKILL.md
 └── zh/
-    └── index.html   # Traditional Chinese version
+    ├── index.html                    # Traditional Chinese responsive homepage
+    └── prompt.html                   # Traditional Chinese setup-prompt copy page
 ```
 
 The site is static HTML and CSS. It has no build step, external JavaScript dependency, server, or required image assets.
@@ -104,6 +118,8 @@ Before publishing, scan the changed content for personal data, account numbers, 
 - 七日入門計畫，Day 1 從 `memory-curator` 開始。
 - 按用途分組的技能介紹和短範例提示詞，並加入五項技能：`calendar-guardian`、`email-triage`、`pdf-pro`、`meal-plan-generator` 和 `travel-day-planner`。
 - 適合軟體及自動化建置工作的選讀 Builder track。
+- 中英雙語的 Muse 設定提示詞，包含記憶匯入流程，並提供兩個語言版本的複製頁面。
+- 可複製使用的 Full-powered AGENTS.md 改編指南。
 - 安全匯入技能的五步驟方法，以及新手檢查清單。
 - 新使用者邀請資訊：邀請碼 `DMGYCU`；雙方各得 10 億 Muse tokens；加入後 48 小時內到 Settings 兌換。
 
@@ -146,10 +162,22 @@ Before publishing, scan the changed content for personal data, account numbers, 
 
 ```text
 .
-├── index.html       # 英文響應式單頁網站
-├── README.md        # 中英雙語專案說明
+├── README.md                         # 中英雙語專案說明
+├── index.html                        # 英文響應式首頁
+├── prompt.html                       # 英文安裝提示詞複製頁
+├── prompt.md                         # 獨立雙語安裝提示詞
+├── guides/
+│   └── full-powered-agents.md        # 可複製的 AGENTS 改編指南
+├── skills/
+│   ├── active-learning/SKILL.md
+│   ├── cv-review-generation/SKILL.md
+│   ├── deep-research/SKILL.md
+│   ├── good-writing/SKILL.md
+│   ├── markitdown/SKILL.md
+│   └── search-strategy/SKILL.md
 └── zh/
-    └── index.html   # 繁體中文版
+    ├── index.html                    # 繁體中文響應式首頁
+    └── prompt.html                   # 繁體中文安裝提示詞複製頁
 ```
 
 網站使用靜態 HTML 和 CSS，沒有建置步驟、外部 JavaScript 相依套件、伺服器或必需圖片素材。
