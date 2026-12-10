@@ -4,6 +4,10 @@ A shareable starter guide for new Muse users. The site introduces reusable skill
 
 **Repository:** [github.com/lilikevin/muse-starter-skills](https://github.com/lilikevin/muse-starter-skills)
 
+## License
+
+The MIT License applies to original code and text authored for this repository. It does not cover third-party or adapted material listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), and it does not grant rights in the Muse source PDF or other upstream material. See [LICENSE](LICENSE).
+
 ## Featured project: Ledgerly
 
 [Ledgerly — Personal Finance Manager](https://github.com/lilikevin/finance-manager) is a privacy-first finance workspace that starts with empty data. It runs in a browser, keeps records in that browser, and can copy a workspace snapshot to a Google Sheet owned by the user. Its interface supports English and Traditional Chinese. Browser storage is not encrypted; use a browser profile under your control. The repository also includes a reusable assistant skill: [read `SKILL.md`](https://github.com/lilikevin/finance-manager/blob/main/SKILL.md). To use it in Muse, read the file in full and follow the same five-step review process above before importing it through Muse's custom-skill flow.
@@ -24,7 +28,7 @@ The guide's content is based on the [Muse starter skills guide PDF](https://muse
 
 ## Read and import skills from GitHub
 
-Where a source has been confirmed, each skill link opens its upstream `SKILL.md` or repository. Links that still open GitHub search results are waiting for a verified source. This repository is a guide and does not bundle upstream skill files. Read the source instructions before adding a skill to Muse.
+Where a source has been confirmed, each skill link opens its upstream `SKILL.md` or repository. Links that still open GitHub search results are waiting for a verified source. The repository also includes adapted skill files under `skills/`; read each file's provenance and upstream terms before reuse or import. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 1. Open a skill link and check the repository and its license.
 2. Read the full instructions. Identify the method, required tools, and helper scripts.
@@ -60,6 +64,8 @@ The language links in the page header connect the two versions. When changing a 
 ```text
 .
 ├── README.md                         # Bilingual project documentation
+├── LICENSE                           # MIT for original project material
+├── THIRD_PARTY_NOTICES.md            # Third-party/adapted material scope
 ├── index.html                        # English responsive homepage
 ├── prompt.html                       # English setup-prompt copy page
 ├── prompt.md                         # Standalone bilingual setup prompt
@@ -107,6 +113,10 @@ Before publishing, scan the changed content for personal data, account numbers, 
 
 **Repository：**[github.com/lilikevin/muse-starter-skills](https://github.com/lilikevin/muse-starter-skills)
 
+## 授權
+
+MIT 授權適用於本 repository 原創的程式碼與文字，不涵蓋 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 所列第三方或改編內容，也不會授予 Muse 指南 PDF 或其他上游素材的使用權。詳見 [LICENSE](LICENSE)。
+
 ## 精選專案：Ledgerly
 
 [Ledgerly 個人財務管理工具](https://github.com/lilikevin/finance-manager)是從空白資料開始、重視隱私的財務工作區。它在瀏覽器中執行，並將資料存放於該瀏覽器；使用者也可選擇將工作區副本同步至自己擁有的 Google 試算表。介面支援英文與繁體中文。瀏覽器儲存資料未經加密，請使用自己掌控的瀏覽器個人檔案。 Repository 也附有可重複使用的 assistant skill：[閱讀 `SKILL.md`](https://github.com/lilikevin/finance-manager/blob/main/SKILL.md)。若要匯入 Muse，請先讀完整份檔案，依本指南的五步驟方法審查，再透過 Muse 自訂技能流程匯入。
@@ -127,7 +137,7 @@ Before publishing, scan the changed content for personal data, account numbers, 
 
 ## 從 GitHub 閱讀並匯入技能
 
-已確認來源的技能連結會開啟上游 `SKILL.md` 或 repository。尚未確認來源的項目仍會前往 GitHub 搜尋結果。本 repository 提供入門指南，未附上其他作者的原始技能檔案；匯入前請先閱讀來源說明。
+已確認來源的技能連結會開啟上游 `SKILL.md` 或 repository。尚未確認來源的項目仍會前往 GitHub 搜尋結果。本 repository 的 `skills/` 資料夾亦收錄部分改編技能檔案；重用或匯入前，請閱讀個別檔案的來源標示及上游條款，並參閱 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 1. 點選技能連結，檢查來源 repository 及其授權條款。
 2. 閱讀完整技能說明，確認其方法、所需工具及輔助程式。
@@ -163,6 +173,8 @@ Before publishing, scan the changed content for personal data, account numbers, 
 ```text
 .
 ├── README.md                         # 中英雙語專案說明
+├── LICENSE                           # 原創專案內容採 MIT 授權
+├── THIRD_PARTY_NOTICES.md            # 第三方／改編素材範圍
 ├── index.html                        # 英文響應式首頁
 ├── prompt.html                       # 英文安裝提示詞複製頁
 ├── prompt.md                         # 獨立雙語安裝提示詞
