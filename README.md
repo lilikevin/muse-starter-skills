@@ -2,7 +2,7 @@
 
 A shareable starter guide for new Muse users. The site introduces reusable skills, a practical seven-day adoption plan, skill examples grouped by task, and a five-step method for reviewing imported skills safely. It is available in English and Traditional Chinese.
 
-**Live site:** [https://lilikevin.github.io/muse-starter-skills/](https://lilikevin.github.io/muse-starter-skills/) · **Repository:** [github.com/lilikevin/muse-starter-skills](https://github.com/lilikevin/muse-starter-skills)
+**Repository:** [github.com/lilikevin/muse-starter-skills](https://github.com/lilikevin/muse-starter-skills)
 
 ## Featured project: Ledgerly
 
@@ -75,18 +75,6 @@ python3 -m http.server 8000
 
 Then visit `http://localhost:8000/` for English or `http://localhost:8000/zh/` for Traditional Chinese.
 
-## Publish with GitHub Pages
-
-The repository's default publishing source is the root of the `main` branch. To enable or check publishing:
-
-1. Open the repository's **Settings** tab.
-2. Select **Pages** in the sidebar.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select branch `main` and folder `/(root)`, then save.
-5. Wait for the Pages deployment to finish. GitHub displays the published address on the Pages settings screen.
-
-For this repository, the expected address is `https://lilikevin.github.io/muse-starter-skills/`. The Chinese page is at `https://lilikevin.github.io/muse-starter-skills/zh/`.
-
 ## Update the guide
 
 1. Edit the relevant HTML page or pages. Keep the layout responsive and retain semantic headings and links.
@@ -103,7 +91,7 @@ Before publishing, scan the changed content for personal data, account numbers, 
 
 這是一份供新 Muse 使用者分享的入門指南。網站介紹可重複使用的技能、實用的七日採用計畫、依任務分類的技能範例，以及安全檢查匯入技能的五步驟方法。網站提供英文和繁體中文版本。
 
-**網站網址：**[https://lilikevin.github.io/muse-starter-skills/](https://lilikevin.github.io/muse-starter-skills/) · **Repository：**[github.com/lilikevin/muse-starter-skills](https://github.com/lilikevin/muse-starter-skills)
+**Repository：**[github.com/lilikevin/muse-starter-skills](https://github.com/lilikevin/muse-starter-skills)
 
 ## 精選專案：Ledgerly
 
@@ -175,18 +163,6 @@ python3 -m http.server 8000
 ```
 
 接著瀏覽 `http://localhost:8000/` 查看英文版，或瀏覽 `http://localhost:8000/zh/` 查看繁體中文版。
-
-## 使用 GitHub Pages 發布
-
-repository 預設使用 `main` 分支根目錄作為發布來源。啟用或檢查網站發布設定：
-
-1. 開啟 repository 的 **Settings**。
-2. 在側欄選擇 **Pages**。
-3. 在 **Build and deployment** 選擇 **Deploy from a branch**。
-4. 選擇 `main` 分支及 `/(root)` 資料夾，然後儲存。
-5. 等待 Pages 部署完成。GitHub 會在 Pages 設定頁顯示網站網址。
-
-此 repository 預期的網址是 `https://lilikevin.github.io/muse-starter-skills/`。繁體中文版位於 `https://lilikevin.github.io/muse-starter-skills/zh/`。
 
 ## 更新指南
 
