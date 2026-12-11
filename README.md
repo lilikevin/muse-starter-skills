@@ -22,7 +22,7 @@ The MIT License applies to original code and text authored for this repository. 
 - A bilingual copy-ready setup prompt, including the memory-import workflow, plus separate copy pages for each language.
 - An adapted, copyable guide to the full-powered AGENTS.md rules.
 - A five-step review process for importing skills, plus a starter checklist.
-- A new-user invitation: code `DMGYCU`, one billion Muse tokens for each side, redeemed in Settings within 48 hours of joining.
+- A new-user invitation: code `DHRRLJ`, one billion Muse tokens for each side, redeemed in Settings within 48 hours of joining.
 
 The guide's content is based on the [Muse starter skills guide PDF](https://muse.ai/files/1480741998447147/1529537885766266/kg9fsxll5jwvzliwhpmu8ufc/muse-starter-skills-guide.pdf), with the updates described above. Public pages should contain no personal data, account numbers, or private details.
 
@@ -132,7 +132,7 @@ MIT 授權適用於本 repository 原創的程式碼與文字，不涵蓋 [THIRD
 - 中英雙語的 Muse 設定提示詞，包含記憶匯入流程，並提供兩個語言版本的複製頁面。
 - 可複製使用的 Full-powered AGENTS.md 改編指南。
 - 安全匯入技能的五步驟方法，以及新手檢查清單。
-- 新使用者邀請資訊：邀請碼 `DMGYCU`；雙方各得 10 億 Muse tokens；加入後 48 小時內到 Settings 兌換。
+- 新使用者邀請資訊：邀請碼 `DHRRLJ`；雙方各得 10 億 Muse tokens；加入後 48 小時內到 Settings 兌換。
 
 指南以 [Muse starter skills guide PDF](https://muse.ai/files/1480741998447147/1529537885766266/kg9fsxll5jwvzliwhpmu8ufc/muse-starter-skills-guide.pdf) 為內容來源，並套用上述更新。公開頁面不得包含個人資料、帳號編號或私人細節。
 
